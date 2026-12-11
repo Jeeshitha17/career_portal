@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Career Guidance Portal</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Smart Career Guidance and Job Recommendation Portal</h1>
+
+    <p>
+        Welcome to our Smart Career Guidance and Job Recommendation Portal.
+        Find suitable career paths and job opportunities based on your skills.
+    </p>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="#">About</a>
+        <a href="{{ url_for('careers') }}">Careers</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>Welcome to Smart Career Guidance Portal</h2>
+
+        <p>
+            Explore career opportunities based on your education,
+            skills and interests.
+        </p>
+    </section>
+
+    <section>
+
+        <h2>Find Your Career Path</h2>
+
+        <form action="{{ url_for('recommend') }}" method="POST">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="text"
+                name="education"
+                placeholder="Your Education"
+                required
+            >
+
+            <input
+                type="text"
+                name="skills"
+                placeholder="Python, Java, SQL"
+                required
+            >
+
+            <input
+                type="text"
+                name="interests"
+                placeholder="Web Development"
+                required
+            >
+
+            <button type="submit">
+                Get Career Recommendation
+            </button>
+
+        </form>
+
+    </section>
+
+</body>
+</html>

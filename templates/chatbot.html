@@ -1,0 +1,10 @@
+<h2>AI Career Chatbot</h2>
+<p>Ask me about Python, Java, Data Analyst, Salary, Courses...</p>
+<form method="POST">
+<input name="message" placeholder="Ask about career..." required style="width:300px;padding:10px">
+<button>Send</button>
+</form>
+{% if reply %}
+<p style="background:#e8f5e9;padding:15px;border-radius:10px"><b>Bot:</b> {{reply}}</p>
+{% endif %}
+<br><a href="/">Go to Home</a>

@@ -1,0 +1,15 @@
+<h2>Welcome, {{user['name']}}!</h2>
+<p>Your details are filled automatically. Click below to get your career.</p>
+<form action="/recommend" method="POST">
+<label>Name:</label><br>
+<input name="name" value="{{user['name']}}"><br><br>
+<label>Education:</label><br>
+<input name="education" value="{{user['education']}}"><br><br>
+<label>Skills:</label><br>
+<input name="skills" value="{{user['skills']}}"><br><br>
+<label>Interests:</label><br>
+<input name="interests" value="{{user['interests']}}"><br><br>
+<button>Get Career Recommendation</button>
+</form>
+<br>
+<a href="/chatbot">AI Chatbot</a> | <a href="/logout">Logout</a>
